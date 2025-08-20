@@ -1,0 +1,266 @@
+    *{
+    margin: 0;
+    font-family: sans-serif;
+}
+html{
+    box-sizing: border-box;
+}
+*,*::before,*::after{box-sizing: inherit;}
+a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    display: inline-block;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+.fa-magnifying-glass{
+    padding-top: 20px; 
+    padding-right: 20px;
+    padding-left: 900px;
+}
+.fa-house{
+    padding-right: 10px;
+}
+
+a:hover{
+    text-decoration: none;
+    padding: 12px;
+    color: white;
+}
+.parent{
+    background-color:wheat ;
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    margin-left: 360px;
+    visibility: hidden;
+
+}
+
+.drop:hover +.parent{
+    visibility: visible;
+
+}
+
+.img{
+    width: 100%;
+    height: auto;
+}
+
+.text{
+    background-color: black;
+    font-size: 20px;
+    color: white;
+    position: relative;
+    bottom: 90px;
+    left: 50px;
+    
+}
+
+.text:hover{
+    background-color: brown;
+
+}
+.our-team{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.meet{
+    text-align: center;
+    margin-bottom: 50x;
+}
+
+.avatar{
+    border-radius: 50%;
+    margin-top: 60px;
+}
+.mo{
+    margin: 15px;
+}
+.sec{
+    
+    text-align: center;
+}
+.flex{
+    display: flex ;
+    justify-content: space-between;
+
+}
+
+.gray{
+    background-color: rgb(40, 40, 40);
+    margin-top: 60px;
+    padding-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    height: 450px;
+
+
+
+}
+.white{
+    background: white;
+    height: 360px;
+    justify-content: space-between;
+    width: 24%;
+    line-height: 30px
+}
+
+.snow{
+    width: 100%;
+    height: 160px;
+}
+.our-work{
+    width: 25%;
+    color: white;
+    line-height: 30px;
+}
+
+.white h3,p {
+    padding-left: 12px;
+}
+
+.our-work h2{
+    margin-bottom: 20px;
+    margin-left: 60px;
+}
+
+.our-work p{
+    margin-left: 7px;
+}
+
+.pricing{
+    text-align: center;
+    margin-top: 60px;
+
+}
+
+.pricing p{
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.basic{
+    width: 30%;
+    margin-top: 60px;
+    border: 1px solid whitesmoke;
+    
+
+}
+.basic:hover{
+    box-shadow: 5px 5px 25px gray;
+}
+.basic h4{
+    background-color: black;
+    color: white;
+    padding: 30px 0;
+    
+}
+
+.basic p{
+    padding: 17px 0;
+    border:  1px solid whitesmoke;
+
+}
+
+.spang{
+    font-weight: bold;
+}
+
+.mido{
+    display: flex;
+    justify-content: space-around;
+}
+
+.sign{
+    background-color: aqua;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.sign:hover{
+    background-color:  rgb(60, 186, 49);
+}
+
+.form{
+    background-color: whitesmoke;
+    margin-top: 100px;
+    display: flex;
+    padding: 60px 0;
+    justify-content: space-around;
+
+}
+
+.contact-us h1{
+    border-bottom: 4px teal solid;
+    display: inline-block;
+
+}
+
+.contact-us{
+    width: 40%;
+    line-height: 40px;
+
+}
+.real-form{
+    background-color: white;
+    width: 25%;
+    padding-left: 20px;
+    padding-top: 30px;
+
+}
+
+input{
+    border: none;
+    border-bottom: 1px solid gray;
+    height: 30px;
+    width: 80%;
+
+}
+.checkbox{
+    width: 20px;
+}
+
+.check-label{
+    position: relative;
+    bottom: 10px;
+    left: 19px;
+}
+
+.me{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    float: right;
+    margin-bottom: 17px;
+    margin-right: 20px;
+}
+
+.ko{
+    margin: 0;
+    padding: 0;
+    color: black;
+    position: fixed;
+    
+}
+a.ko:hover{
+    color: inherit;
+    text-decoration: none;
+    cursor: default;
+    pointer-events: none;
+    color: gray;
+    text-decoration: none;
+    cursor: default;
+}
+
